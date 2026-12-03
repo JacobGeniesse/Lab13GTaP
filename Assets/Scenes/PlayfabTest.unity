@@ -755,10 +755,10 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1076088316}
-        m_TargetAssemblyTypeName: LoginScreen, Assembly-CSharp
-        m_MethodName: AttemptLogin
-        m_Mode: 1
+      - m_Target: {fileID: 1076088317}
+        m_TargetAssemblyTypeName: PlayFabManager, Assembly-CSharp
+        m_MethodName: DeviceIDLoginButtonClicked
+        m_Mode: 5
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
