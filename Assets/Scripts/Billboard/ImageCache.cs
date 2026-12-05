@@ -1,6 +1,7 @@
 using System.IO;
 using System;
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Networking;
 
@@ -31,7 +32,7 @@ public class ImageCache : MonoBehaviour
 
     public Texture2D[] billboards = new Texture2D[3];
 
-    public bool[] finished = new bool[3] { false, false, false};
+    public List<bool> finished = new List<bool>();
 
     private void Start()
     {
@@ -69,15 +70,15 @@ public class ImageCache : MonoBehaviour
         {
             case 0:
                 billboards[0] = incomingTexture;
-                finished[0] = true;
+                finished.Add(true);
                 break;
             case 1:
                 billboards[1] = incomingTexture;
-                finished[1] = true;
+                finished.Add(true);
                 break;
             case 2:
                 billboards[2] = incomingTexture;
-                finished[2] = true;
+                finished.Add(true);
                 break;
         }
     }

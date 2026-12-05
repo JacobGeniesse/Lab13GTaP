@@ -12,7 +12,7 @@ public class ImageLoader : MonoBehaviour
     {
         billBoardMat = GetComponent<Renderer>().material;
 
-        InvokeRepeating("UpdateBillBoard", 0, 5);
+        InvokeRepeating("StartUpdating", 2, 2);
     }
 
     private void UpdateBillBoard()
@@ -30,6 +30,9 @@ public class ImageLoader : MonoBehaviour
 
     private void StartUpdating()
     {
-        
+        if(ImageCache.instance.billboards.Length >= 3)
+        {
+            InvokeRepeating("UpdateBillBoard", 0, 5);
+        }
     }
 }
